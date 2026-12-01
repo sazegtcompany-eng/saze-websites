@@ -3,10 +3,9 @@ SAZE GLOBAL TRADE · 웹사이트 패키지 (2026)
 
 구성
 ----
-index.html                       세 사이트로 가는 첫 화면
+index.html                       두 사이트로 가는 첫 화면
 01-portfolio-hye-ju-kim.html     Hye Ju Kim 포트폴리오 (한·영·중·일)
 02-saze-global-trade.html        SAZE GLOBAL TRADE 회사 사이트 (한·영·중·일)
-03-tkc-tv-growth-memo.html       TKC TV 제안 메모 (한·영)
 assets/three.min.js              3D 지구본 라이브러리 (three.js r128, MIT License)
 
 바로 보기
